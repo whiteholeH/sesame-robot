@@ -14,3 +14,9 @@
 - Cloned the original project.
 - Created the development branch.
 - Started project development.
+
+## Gait Control Development
+
+- Study the original gait control algorithm.
+- Analyze servo motion sequences.
+- Design a new motion control method.
